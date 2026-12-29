@@ -1,0 +1,98 @@
+# Column mapping for Harbor & Pine Supply Co. sample files.
+# Add a client's header names to the lists below — no code changes required.
+
+company_name: Harbor & Pine Supply Co.
+report_title: Q1 2026 Management Report
+currency_symbol: "$"
+
+# Canonical region names. Incoming values are matched case-insensitively.
+region_aliases:
+  northeast: Northeast
+  ne: Northeast
+  n. east: Northeast
+  "n east": Northeast
+  midwest: Midwest
+  mw: Midwest
+  mid west: Midwest
+  south: South
+  se: South
+  southeast: South
+  west: West
+  w: West
+  wc: West
+
+sales:
+  date:
+    - Order Date
+    - date
+    - Sale Date
+    - Transaction Date
+    - Date
+  order_id:
+    - "Invoice #"
+    - order_id
+    - Order ID
+    - Invoice
+    - Inv No
+    - Invoice No
+  region:
+    - Region
+    - territory
+    - Sales Region
+    - Territory
+  product:
+    - Product Name
+    - item
+    - Product
+    - SKU Description
+    - Item
+  category:
+    - Category
+    - cat
+    - Product Category
+  quantity:
+    - Qty
+    - units
+    - Quantity
+    - Units Sold
+    - Units
+  unit_price:
+    - Unit Price
+    - price
+    - Price
+    - Unit Cost
+  revenue:
+    - Line Total
+    - amount
+    - Revenue
+    - Total
+    - Sales Amount
+    - Amount
+
+expenses:
+  date:
+    - Date
+    - Expense Date
+    - date
+    - Transaction Date
+  expense_id:
+    - Expense ID
+    - id
+    - Ref
+    - Reference
+  category:
+    - Category
+    - Expense Category
+    - Type
+  description:
+    - Description
+    - Memo
+    - Notes
+  amount:
+    - Amount
+    - amount
+    - Cost
+  region:
+    - Region
+    - Office
+    - Location

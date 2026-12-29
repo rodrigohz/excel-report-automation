@@ -1,0 +1,71 @@
+date,order_id,territory,item,cat,units,price,amount
+02/02/2026,WE-0005,W, Work Gloves ,safety,3,$11.50,$34.50
+02/02/2026,WE-0006, west , Cordless Drill ,tools,14,$129.00,"$1,806.00"
+02/02/2026,WE-0007, west , Hex Bolt Kit ,hardware,8,$18.50,$148.00
+02/02/2026,WE-0014,WEST, Copper Fitting ,hardware,14,$9.40,$131.60
+02/02/2026,WE-0020,WEST, Hi-Vis Vest ,safety,10,$19.90,$199.00
+02/02/2026,WE-0024, west , Shop Towels ,consumables,18,$22.00,$396.00
+02/02/2026,WE-0042,WEST, Safety Glasses ,safety,4,$14.20,$56.80
+02/02/2026,WE-0052, west , Abrasive Discs ,consumables,17,$16.80,$285.60
+02/04/2026,WE-0040,W, Torque Wrench ,tools,6,$86.00,$516.00
+02/04/2026,WE-0045,W, Abrasive Discs ,consumables,4,$16.80,$67.20
+02/06/2026,WE-0019,West, Hex Bolt Kit ,hardware,2,$18.50,$37.00
+02/06/2026,WE-0038,W, Abrasive Discs ,consumables,14,$16.80,$235.20
+02/06/2026,WE-0053,W, Cutting Fluid ,consumables,18,$31.25,$562.50
+02/06/2026,WE-0056, west , Safety Glasses ,safety,18,$14.20,$255.60
+02/07/2026,WE-0004,W, Steel Bracket ,hardware,11,$12.75,$140.25
+02/07/2026,WE-0018,WEST, Copper Fitting ,hardware,4,$9.40,$37.60
+02/07/2026,WE-0028,W, Abrasive Discs ,consumables,3,$16.80,$50.40
+02/08/2026,WE-0017,WEST, Copper Fitting ,hardware,11,$9.40,$103.40
+02/08/2026,WE-0037,W, Clamp Set ,tools,10,$42.50,$425.00
+02/09/2026,WE-0022,WEST, Cordless Drill ,tools,13,$129.00,"$1,677.00"
+02/09/2026,WE-0025,West, Cordless Drill ,tools,5,$129.00,$645.00
+
+02/09/2026,WE-0032,W, Cutting Fluid ,consumables,2,$31.25,$62.50
+02/09/2026,WE-0061,W, Copper Fitting ,hardware,17,$9.40,$159.80
+02/10/2026,WE-0003, west , Copper Fitting ,hardware,11,$9.40,$103.40
+02/10/2026,WE-0029, west , Copper Fitting ,hardware,17,$9.40,$159.80
+02/10/2026,WE-0034, west , Safety Glasses ,safety,18,$14.20,$255.60
+02/10/2026,WE-0064,West, Steel Bracket ,hardware,10,$12.75,$127.50
+02/11/2026,WE-0015,W, Hi-Vis Vest ,safety,11,$19.90,$218.90
+02/11/2026,WE-0048, west , Shop Towels ,consumables,10,$22.00,$220.00
+02/12/2026,WE-0016,W, Steel Bracket ,hardware,14,$12.75,$178.50
+02/12/2026,WE-0027,West, Cordless Drill ,tools,9,$129.00,"$1,161.00"
+02/12/2026,WE-0046, west , Abrasive Discs ,consumables,13,$16.80,$218.40
+02/12/2026,WE-0057,WEST, Shop Towels ,consumables,4,$22.00,$88.00
+02/13/2026,WE-0013, west , Work Gloves ,safety,10,$11.50,$115.00
+02/13/2026,WE-0013, west ,Work Gloves,Safety,10,$11.50,$115.00
+02/13/2026,WE-0021,W, Clamp Set ,tools,5,$42.50,$212.50
+02/13/2026,WE-0035,W, Safety Glasses ,safety,12,$14.20,$170.40
+02/13/2026,WE-0055,West, Steel Bracket ,hardware,3,$12.75,$38.25
+02/14/2026,WE-0049, west , Work Gloves ,safety,5,$11.50,$57.50
+02/14/2026,WE-0058,WEST, Torque Wrench ,tools,3,$86.00,$258.00
+02/14/2026,WE-0066,West, Work Gloves ,safety,16,$11.50,$184.00
+02/15/2026,WE-0011,W, Abrasive Discs ,consumables,15,$16.80,$252.00
+02/15/2026,WE-0065,W, Shop Towels ,consumables,11,$22.00,$242.00
+02/17/2026,WE-0060,WEST, Steel Bracket ,hardware,16,$12.75,$204.00
+02/18/2026,WE-0012,W, Copper Fitting ,hardware,12,$9.40,$112.80
+02/18/2026,WE-0039, west , Torque Wrench ,tools,12,$86.00,"$1,032.00"
+02/18/2026,WE-0054, west , Shop Towels ,consumables,4,$22.00,$88.00
+02/19/2026,WE-0026, west , Hex Bolt Kit ,hardware,9,$18.50,$166.50
+02/19/2026,WE-0036,W, Clamp Set ,tools,15,$42.50,$637.50
+02/19/2026,WE-0044,West, Steel Bracket ,hardware,13,$12.75,$165.75
+02/20/2026,WE-0043,West, Abrasive Discs ,consumables,10,$16.80,$168.00
+02/20/2026,WE-0062,WEST, Hi-Vis Vest ,safety,15,$19.90,$298.50
+02/21/2026,WE-0009,West, Work Gloves ,safety,15,$11.50,$172.50
+02/21/2026,WE-0010,W, Steel Bracket ,hardware,11,$12.75,$140.25
+02/21/2026,WE-0050,W, Abrasive Discs ,consumables,1,$16.80,$16.80
+02/22/2026,WE-0002,West, Hi-Vis Vest ,safety,6,$19.90,$119.40
+02/22/2026,WE-0031,WEST, Safety Glasses ,safety,1,$14.20,$14.20
+02/22/2026,WE-0059, west , Hi-Vis Vest ,safety,10,$19.90,$199.00
+02/23/2026,WE-0008,W, Safety Glasses ,safety,4,$14.20,$56.80
+02/24/2026,WE-0033,W, Abrasive Discs ,consumables,13,$16.80,$218.40
+02/25/2026,WE-0041,West, Work Gloves ,safety,18,$11.50,$207.00
+02/25/2026,WE-0047,WEST, Work Gloves ,safety,2,$11.50,$23.00
+02/26/2026,WE-0001,West, Shop Towels ,consumables,2,$22.00,$44.00
+02/26/2026,WE-0023,West, Clamp Set ,tools,8,$42.50,$340.00
+02/26/2026,WE-0030,WEST, Hi-Vis Vest ,safety,17,$19.90,$338.30
+02/26/2026,WE-0063,W, Safety Glasses ,safety,3,$14.20,$42.60
+02/26/2026,WE-0068,WEST, Torque Wrench ,tools,12,$86.00,"$1,032.00"
+02/27/2026,WE-0051, west , Cordless Drill ,tools,12,$129.00,"$1,548.00"
+02/27/2026,WE-0067,WEST, Safety Glasses ,safety,7,$14.20,$99.40

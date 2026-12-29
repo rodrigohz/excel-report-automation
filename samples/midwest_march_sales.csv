@@ -1,0 +1,70 @@
+Midwest warehouse extract — March 2026
+Please send questions to accounting
+
+Transaction Date,Inv No,Territory,SKU Description,Category,Units Sold,Unit Cost,Total
+03/02/26,MW-0015,Midwest,Cutting Fluid,Consumables,9,USD 31.25,USD 281.25
+03/03/26,MW-0059,Mid West,Hi-Vis Vest,Safety,4,USD 19.90,USD 79.60
+03/04/26,MW-0045,Midwest,Safety Glasses,Safety,18,USD 14.20,USD 255.60
+03/05/26,MW-0023,MW,Work Gloves,Safety,6,USD 11.50,USD 69.00
+03/06/26,MW-0013,Midwest,Torque Wrench,Tools,3,USD 86.00,USD 258.00
+03/06/26,MW-0016,MW,Clamp Set,Tools,10,USD 42.50,USD 425.00
+03/08/26,MW-0042,Mid West,Hex Bolt Kit,Hardware,8,USD 18.50,USD 148.00
+03/08/26,MW-0044,Midwest,Cutting Fluid,Consumables,17,USD 31.25,USD 531.25
+03/09/26,MW-0025,Mid West,Hi-Vis Vest,Safety,13,USD 19.90,USD 258.70
+03/09/26,MW-0026,Mid West,Safety Glasses,Safety,4,USD 14.20,USD 56.80
+,,,,,,,
+03/09/26,MW-0038,MW,Work Gloves,Safety,17,USD 11.50,USD 195.50
+03/10/26,MW-0021,MW,Clamp Set,Tools,10,USD 42.50,USD 425.00
+03/11/26,MW-0008,MW,Cutting Fluid,Consumables,6,USD 31.25,USD 187.50
+03/11/26,MW-0014,Mid West,Copper Fitting,Hardware,17,USD 9.40,USD 159.80
+03/11/26,MW-0028,Mid West,Torque Wrench,Tools,18,USD 86.00,"USD 1,548.00"
+03/11/26,MW-0031,MW,Safety Glasses,Safety,7,USD 14.20,USD 99.40
+03/12/26,MW-0035,Midwest,Copper Fitting,Hardware,17,USD 9.40,USD 159.80
+03/12/26,MW-0048,Mid West,Steel Bracket,Hardware,8,USD 12.75,USD 102.00
+03/12/26,MW-0052,Mid West,Abrasive Discs,Consumables,16,USD 16.80,USD 268.80
+03/12/26,MW-BAD3,Midwest,Hex Bolt Kit,Hardware,,USD 18.50,USD 37.00
+03/13/26,MW-0029,Mid West,Clamp Set,Tools,9,USD 42.50,USD 382.50
+03/13/26,MW-0037,Midwest,Hi-Vis Vest,Safety,17,USD 19.90,USD 338.30
+03/13/26,MW-0041,Mid West,Abrasive Discs,Consumables,13,USD 16.80,USD 218.40
+03/13/26,MW-0053,MW,Shop Towels,Consumables,3,USD 22.00,USD 66.00
+03/13/26,MW-0062,MW,Cutting Fluid,Consumables,4,USD 31.25,USD 125.00
+03/14/26,MW-0007,Midwest,Safety Glasses,Safety,4,USD 14.20,USD 56.80
+03/14/26,MW-0046,Mid West,Hex Bolt Kit,Hardware,7,USD 18.50,USD 129.50
+03/15/26,MW-0039,Mid West,Steel Bracket,Hardware,17,USD 12.75,USD 216.75
+03/16/26,MW-0017,MW,Clamp Set,Tools,1,USD 42.50,USD 42.50
+03/16/26,MW-0032,Mid West,Cutting Fluid,Consumables,5,USD 31.25,USD 156.25
+03/16/26,MW-0050,MW,Steel Bracket,Hardware,5,USD 12.75,USD 63.75
+03/16/26,MW-0054,MW,Shop Towels,Consumables,15,USD 22.00,USD 330.00
+03/16/26,MW-0057,MW,Cordless Drill,Tools,3,USD 129.00,USD 387.00
+03/17/26,MW-0022,Mid West,Clamp Set,Tools,14,USD 42.50,USD 595.00
+03/17/26,MW-0043,MW,Cutting Fluid,Consumables,13,USD 31.25,USD 406.25
+03/17/26,MW-0058,Midwest,Torque Wrench,Tools,15,USD 86.00,"USD 1,290.00"
+03/18/26,MW-0005,Mid West,Clamp Set,Tools,11,USD 42.50,USD 467.50
+03/18/26,MW-0030,Mid West,Torque Wrench,Tools,6,USD 86.00,USD 516.00
+03/18/26,MW-0061,Mid West,Steel Bracket,Hardware,18,USD 12.75,USD 229.50
+03/19/26,MW-0002,MW,Safety Glasses,Safety,16,USD 14.20,USD 227.20
+03/20/26,MW-0010,Midwest,Abrasive Discs,Consumables,15,USD 16.80,USD 252.00
+03/21/26,MW-0063,MW,Shop Towels,Consumables,5,USD 22.00,USD 110.00
+03/22/26,MW-0004,Mid West,Torque Wrench,Tools,16,USD 86.00,"USD 1,376.00"
+03/22/26,MW-0006,MW,Safety Glasses,Safety,1,USD 14.20,USD 14.20
+03/22/26,MW-0027,MW,Torque Wrench,Tools,11,USD 86.00,USD 946.00
+03/22/26,MW-0047,MW,Steel Bracket,Hardware,12,USD 12.75,USD 153.00
+03/22/26,MW-0060,Midwest,Torque Wrench,Tools,14,USD 86.00,"USD 1,204.00"
+03/23/26,MW-0001,Mid West,Cutting Fluid,Consumables,5,USD 31.25,USD 156.25
+03/23/26,MW-0012,Midwest,Abrasive Discs,Consumables,17,USD 16.80,USD 285.60
+03/23/26,MW-0033,Midwest,Clamp Set,Tools,16,USD 42.50,USD 680.00
+03/23/26,MW-0056,Midwest,Shop Towels,Consumables,1,USD 22.00,USD 22.00
+03/24/26,MW-0024,Mid West,Hex Bolt Kit,Hardware,7,USD 18.50,USD 129.50
+03/24/26,MW-0036,Mid West,Work Gloves,Safety,8,USD 11.50,USD 92.00
+03/25/26,MW-0009,MW,Hex Bolt Kit,Hardware,11,USD 18.50,USD 203.50
+03/25/26,MW-0034,Mid West,Copper Fitting,Hardware,10,USD 9.40,USD 94.00
+03/26/26,MW-0011,MW,Hex Bolt Kit,Hardware,16,USD 18.50,USD 296.00
+03/26/26,MW-0020,Mid West,Cordless Drill,Tools,15,USD 129.00,"USD 1,935.00"
+03/26/26,MW-0055,Mid West,Copper Fitting,Hardware,14,USD 9.40,USD 131.60
+03/27/26,MW-0064,Midwest,Work Gloves,Safety,14,USD 11.50,USD 161.00
+03/28/26,MW-0003,Mid West,Hex Bolt Kit,Hardware,1,USD 18.50,USD 18.50
+03/28/26,MW-0018,MW,Hex Bolt Kit,Hardware,8,USD 18.50,USD 148.00
+03/28/26,MW-0051,MW,Torque Wrench,Tools,4,USD 86.00,USD 344.00
+03/29/26,MW-0019,Mid West,Work Gloves,Safety,3,USD 11.50,USD 34.50
+03/29/26,MW-0040,MW,Clamp Set,Tools,12,USD 42.50,USD 510.00
+03/30/26,MW-0049,Mid West,Safety Glasses,Safety,4,USD 14.20,USD 56.80

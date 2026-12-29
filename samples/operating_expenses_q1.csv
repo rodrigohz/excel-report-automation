@@ -1,0 +1,23 @@
+Date,Expense ID,Category,Description,Amount,Region
+01/28/2026,EXP-0001,Payroll,Warehouse and counter staff,"$9,360.05",West
+01/28/2026,EXP-0002,Rent,Regional warehouse lease,"$3,335.94",Northeast
+01/28/2026,EXP-0003,Shipping,Outbound freight,"$1,748.72",West
+01/28/2026,EXP-0004,Utilities,Power and water,$749.99,West
+01/28/2026,EXP-0005,Marketing,Trade show and catalog,$869.82,West
+01/28/2026,EXP-0006,Insurance,Liability policy installment,"$1,129.09",South
+02/26/2026,EXP-0007,Payroll,Warehouse and counter staff,"$9,630.33",South
+02/26/2026,EXP-0008,Rent,Regional warehouse lease,"$2,856.97",West
+02/26/2026,EXP-0009,Shipping,Outbound freight,"$1,670.85",West
+02/26/2026,EXP-0010,Utilities,Power and water,$783.06,Northeast
+02/26/2026,EXP-0011,Marketing,Trade show and catalog,$895.75,South
+02/26/2026,EXP-0012,Insurance,Liability policy installment,"$1,079.37",Northeast
+
+03/27/2026,EXP-0013,Payroll,Warehouse and counter staff,"$9,099.54",South
+03/27/2026,EXP-0014,Rent,Regional warehouse lease,"$3,000.82",West
+03/27/2026,EXP-0015,Shipping,Outbound freight,"$1,546.20",South
+03/27/2026,EXP-0016,Utilities,Power and water,$687.63,Midwest
+03/27/2026,EXP-0017,Marketing,Trade show and catalog,$843.94,Midwest
+03/27/2026,EXP-0018,Insurance,Liability policy installment,"$1,230.07",South
+01/28/2026,EXP-0001,Payroll,Warehouse and counter staff,"$9,360.05",West
+02/30/2026,EXP-BAD,Utilities,Bad date,$100.00,West
+03/12/2026,EXP-BAD2,Shipping,Missing amount,,South

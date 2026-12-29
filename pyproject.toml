@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "excel-report-automation"
+version = "1.0.0"
+description = "Turn messy monthly sales and expense spreadsheets into a formatted management report."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Rodrigo Hernandez" }]
+keywords = ["excel", "pandas", "reporting", "automation", "openpyxl"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial :: Spreadsheet",
+]
+dependencies = [
+  "pandas>=2.2",
+  "openpyxl>=3.1",
+  "matplotlib>=3.8",
+  "reportlab>=4.0",
+  "pyyaml>=6.0",
+  "typer>=0.12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6", "pillow>=10.0"]
+
+[project.scripts]
+report = "excel_report.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/rodrigohz/excel-report-automation"
+Author = "https://redglareconsulting.com"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+excel_report = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# Typer declares CLI options as function-default calls.
+"src/excel_report/cli.py" = ["B008"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["excel_report"]
